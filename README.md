@@ -9,3 +9,4 @@
 | 7 | [Minimum Distance Between Three Equal Elements I](./LeetCode/Easy/Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I) | [LeetCode](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/) | Easy | 29 Sept 2026 | 08:14 pm |
 | 8 | [Maximum Nesting Depth of Two Valid Parentheses Strings](./LeetCode/Medium/Maximum%20Nesting%20Depth%20of%20Two%20Valid%20Parentheses%20Strings) | [LeetCode](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium | 30 Sept 2026 | 07:17 pm |
 | 9 | [Smallest Pair With Different Frequencies](./LeetCode/Easy/Smallest%20Pair%20With%20Different%20Frequencies) | [LeetCode](https://leetcode.com/problems/smallest-pair-with-different-frequencies/) | Easy | 07 Oct 2026 | 09:12 pm |
+| 10 | [Remove Outermost Parentheses](./LeetCode/Easy/Remove%20Outermost%20Parentheses) | [LeetCode](https://leetcode.com/problems/remove-outermost-parentheses/) | Easy | 08 Oct 2026 | 06:40 pm |
