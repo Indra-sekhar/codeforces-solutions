@@ -10,3 +10,4 @@
 | 8 | [Maximum Nesting Depth of Two Valid Parentheses Strings](./LeetCode/Medium/Maximum%20Nesting%20Depth%20of%20Two%20Valid%20Parentheses%20Strings) | [LeetCode](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium | 30 Sept 2026 | 07:17 pm |
 | 9 | [Smallest Pair With Different Frequencies](./LeetCode/Easy/Smallest%20Pair%20With%20Different%20Frequencies) | [LeetCode](https://leetcode.com/problems/smallest-pair-with-different-frequencies/) | Easy | 07 Oct 2026 | 09:12 pm |
 | 10 | [Remove Outermost Parentheses](./LeetCode/Easy/Remove%20Outermost%20Parentheses) | [LeetCode](https://leetcode.com/problems/remove-outermost-parentheses/) | Easy | 08 Oct 2026 | 06:40 pm |
+| 11 | [Minimum Value of Merged Integers](./LeetCode/Easy/Minimum%20Value%20of%20Merged%20Integers) | [LeetCode](https://leetcode.com/problems/minimum-value-of-merged-integers/) | Easy | 01 Nov 2026 | 10:01 pm |
