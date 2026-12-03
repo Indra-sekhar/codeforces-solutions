@@ -12,3 +12,4 @@
 | 10 | [Remove Outermost Parentheses](./LeetCode/Easy/Remove%20Outermost%20Parentheses) | [LeetCode](https://leetcode.com/problems/remove-outermost-parentheses/) | Easy | 08 Oct 2026 | 06:40 pm |
 | 11 | [Minimum Value of Merged Integers](./LeetCode/Easy/Minimum%20Value%20of%20Merged%20Integers) | [LeetCode](https://leetcode.com/problems/minimum-value-of-merged-integers/) | Easy | 01 Nov 2026 | 10:01 pm |
 | 12 | [Apply Operations to an Array](./LeetCode/Easy/Apply%20Operations%20to%20an%20Array) | [LeetCode](https://leetcode.com/problems/apply-operations-to-an-array/) | Easy | 02 Dec 2026 | 06:34 pm |
+| 13 | [Find Missing Elements](./LeetCode/Easy/Find%20Missing%20Elements) | [LeetCode](https://leetcode.com/problems/find-missing-elements/) | Easy | 03 Dec 2026 | 06:53 pm |

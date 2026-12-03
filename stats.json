@@ -1,11 +1,11 @@
 {
-  "totalSolved": 12,
-  "currentStreak": 1,
+  "totalSolved": 13,
+  "currentStreak": 2,
   "maxStreak": 5,
-  "lastSyncDate": "2026-12-02",
+  "lastSyncDate": "2026-12-03",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 9,
+    "easy": 10,
     "medium": 3,
     "hard": 0,
     "basic": 0
@@ -22,7 +22,8 @@
     "LeetCode_Smallest_Pair_With_Different_Frequencies": true,
     "LeetCode_Remove_Outermost_Parentheses": true,
     "LeetCode_Minimum_Value_of_Merged_Integers": true,
-    "LeetCode_Apply_Operations_to_an_Array": true
+    "LeetCode_Apply_Operations_to_an_Array": true,
+    "LeetCode_Find_Missing_Elements": true
   },
   "activityHistory": {
     "2026-09-21": 1,
@@ -36,9 +37,10 @@
     "2026-10-07": 1,
     "2026-10-08": 1,
     "2026-11-01": 1,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 1
   },
   "todayProblems": [
-    "Apply Operations to an Array"
+    "Find Missing Elements"
   ]
 }
