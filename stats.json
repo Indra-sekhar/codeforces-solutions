@@ -1,12 +1,12 @@
 {
-  "totalSolved": 13,
-  "currentStreak": 2,
+  "totalSolved": 14,
+  "currentStreak": 1,
   "maxStreak": 5,
-  "lastSyncDate": "2026-12-03",
+  "lastSyncDate": "2026-12-07",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 10,
-    "medium": 3,
+    "medium": 4,
     "hard": 0,
     "basic": 0
   },
@@ -23,7 +23,8 @@
     "LeetCode_Remove_Outermost_Parentheses": true,
     "LeetCode_Minimum_Value_of_Merged_Integers": true,
     "LeetCode_Apply_Operations_to_an_Array": true,
-    "LeetCode_Find_Missing_Elements": true
+    "LeetCode_Find_Missing_Elements": true,
+    "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true
   },
   "activityHistory": {
     "2026-09-21": 1,
@@ -38,9 +39,10 @@
     "2026-10-08": 1,
     "2026-11-01": 1,
     "2026-12-02": 1,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-07": 1
   },
   "todayProblems": [
-    "Find Missing Elements"
+    "Minimum Number of Food Buckets to Feed the Hamsters"
   ]
 }
