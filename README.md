@@ -14,3 +14,4 @@
 | 12 | [Apply Operations to an Array](./LeetCode/Easy/Apply%20Operations%20to%20an%20Array) | [LeetCode](https://leetcode.com/problems/apply-operations-to-an-array/) | Easy | 02 Dec 2026 | 06:34 pm |
 | 13 | [Find Missing Elements](./LeetCode/Easy/Find%20Missing%20Elements) | [LeetCode](https://leetcode.com/problems/find-missing-elements/) | Easy | 03 Dec 2026 | 06:53 pm |
 | 14 | [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 07 Dec 2026 | 07:50 am |
+| 15 | [Pascal's Triangle](./LeetCode/Easy/Pascal's%20Triangle) | [LeetCode](https://leetcode.com/problems/pascals-triangle/) | Easy | 09 Dec 2026 | 07:28 pm |
